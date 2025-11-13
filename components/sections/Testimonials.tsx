@@ -35,7 +35,7 @@ export default function Testimonials() {
             >
               {/* Aspas decorativas */}
               <div className="absolute top-4 left-4 text-8xl text-gray-100 font-serif leading-none">
-                "
+                &ldquo;
               </div>
 
               <div className="flex flex-col md:flex-row gap-6 relative z-10">

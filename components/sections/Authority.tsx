@@ -49,7 +49,7 @@ export default function Authority() {
             {/* Quote */}
             <div className="bg-gray-50 rounded-lg p-6 border-l-4 border-green-600">
               <p className="text-gray-700 italic text-lg">
-                "Minha função é simples: pegar o lead que você já pagou pra gerar e fazer ele virar reunião qualificada. Se não aumentar SQL em 60 dias, você não paga. É assim que eu trabalho — skin in the game, sempre."
+                &ldquo;Minha função é simples: pegar o lead que você já pagou pra gerar e fazer ele virar reunião qualificada. Se não aumentar SQL em 60 dias, você não paga. É assim que eu trabalho — skin in the game, sempre.&rdquo;
               </p>
             </div>
           </div>

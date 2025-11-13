@@ -62,7 +62,7 @@ export default function Urgency() {
                 <h4 className="font-semibold text-gray-900">{testimonial.company}</h4>
                 <p className="text-sm text-gray-600">{testimonial.type}</p>
               </div>
-              <p className="text-gray-700 italic">"{testimonial.quote}"</p>
+              <p className="text-gray-700 italic">&ldquo;{testimonial.quote}&rdquo;</p>
             </div>
           ))}
         </div>
