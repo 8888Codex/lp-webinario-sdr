@@ -42,21 +42,29 @@ export default function Content() {
   ];
 
   return (
-    <section className="bg-white py-12 lg:py-20">
-      <div className="container mx-auto px-4 max-w-4xl">
-        <h2 className="text-3xl lg:text-4xl font-bold text-center text-gray-900 mb-12">
-          No webinário de 45 minutos, você vai descobrir:
-        </h2>
+    <section className="bg-white py-16 lg:py-24">
+      <div className="container mx-auto px-4 max-w-5xl">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl lg:text-5xl font-extrabold text-gray-900 mb-4">
+            No webinário de 45 minutos, você vai descobrir:
+          </h2>
+          <div className="w-24 h-1 bg-gradient-to-r from-green-500 to-emerald-500 mx-auto rounded-full"></div>
+        </div>
 
-        <div className="space-y-6 mb-12">
+        <div className="space-y-8 mb-16">
           {items.map((item, index) => (
-            <div key={index} className="flex gap-4">
-              <div className="flex-shrink-0 text-4xl">{item.icon}</div>
+            <div 
+              key={index} 
+              className="flex gap-6 p-6 rounded-2xl bg-gradient-to-r from-gray-50 to-white border border-gray-100 hover:shadow-lg transition-all duration-300 transform hover:-translate-x-1"
+            >
+              <div className="flex-shrink-0 w-16 h-16 bg-gradient-to-br from-green-100 to-emerald-100 rounded-xl flex items-center justify-center text-3xl shadow-md">
+                {item.icon}
+              </div>
               <div className="flex-1">
-                <h3 className="text-xl font-semibold text-gray-900 mb-2">
+                <h3 className="text-xl lg:text-2xl font-bold text-gray-900 mb-3">
                   {item.title}
                 </h3>
-                <p className="text-gray-700 leading-relaxed">{item.description}</p>
+                <p className="text-gray-700 leading-relaxed text-lg">{item.description}</p>
               </div>
             </div>
           ))}
@@ -65,9 +73,9 @@ export default function Content() {
         <div className="text-center">
           <button
             onClick={scrollToForm}
-            className="bg-green-700 hover:bg-green-800 text-white font-bold py-4 px-8 rounded-lg text-lg transition-colors duration-200"
+            className="bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-700 hover:to-emerald-700 text-white font-bold py-5 px-10 rounded-xl text-lg transition-all duration-300 shadow-xl hover:shadow-2xl transform hover:-translate-y-1"
           >
-            QUERO PARTICIPAR DO DIAGNÓSTICO AO VIVO
+            ✨ QUERO PARTICIPAR DO DIAGNÓSTICO AO VIVO
           </button>
         </div>
       </div>
